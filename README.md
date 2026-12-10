@@ -2,6 +2,26 @@
 
 Raven is a JavaScript practice table for no-limit Texas Hold’em. Play against up to eight computer opponents, then replay a hand with a coach that explains each decision using only the information you had at the time.
 
+![The nine-seat Raven Table with Gengar in the player's seat and all eight opponent sprites around the table](docs/gallery/nine-seat-table.png)
+
+## Meet the table
+
+Gengar sits at the bottom of the table. Starting on Gengar’s left and moving clockwise, each opponent gives you a different habit to practise reading.
+
+| | | |
+|:---|:---|:---|
+| ![Gengar](docs/gallery/gengar.png)<br>**Gengar · Your seat**<br>You choose when to fold, call or raise. | ![Tyranitar](docs/gallery/tyranitar.png)<br>**Tyranitar · Patient**<br>Waits for stronger hands and bets mainly for value. | ![Zoroark](docs/gallery/zoroark.png)<br>**Zoroark · Tricky**<br>Mixes bet sizes, check-raises and slow-plays strong hands. |
+| ![Charizard](docs/gallery/charizard.png)<br>**Charizard · Aggressive**<br>Opens more hands in late position and semi-bluffs with draws. | ![Mewtwo](docs/gallery/mewtwo.png)<br>**Mewtwo · Balanced**<br>Chooses starting hands carefully and mixes value bets with occasional bluffs. | ![Lucario](docs/gallery/lucario.png)<br>**Lucario · Range detective**<br>Uses the betting so far to narrow likely hands and sometimes checks a strong hand. |
+| ![Rayquaza](docs/gallery/rayquaza.png)<br>**Rayquaza · Adaptive**<br>Adjusts aggression to its position and how opponents respond to bets. | ![Umbreon](docs/gallery/umbreon.png)<br>**Umbreon · Loose and passive**<br>Calls to see cheap flops and rarely makes a big bluff. | ![Garchomp](docs/gallery/garchomp.png)<br>**Garchomp · Disciplined**<br>Plays tight in early position and applies pressure with strong hands and selected draws. |
+
+## Inside the coach
+
+Raven sits beside the table. **Tips** explains the current decision using your cards, position, price to call and estimated equity. Switch to **GTO** to see where your hand falls in a starting range and how the range changes by seat.
+
+| Live advice and the maths behind it | Positional starting-hand chart |
+|:---|:---|
+| ![Raven's Tips panel showing its suggested action, the price to call and an equity estimate](docs/gallery/live-coach.png) | ![Raven's GTO panel with a positional range selector and a grid of starting hands](docs/gallery/range-guide.png) |
+
 ## Inside a hand
 
 Suppose an opponent bets £6 into a £12 pot. Calling costs £6 to contest a final pot of £24, so you need 25% equity to break even if the call closes the action and there is no further betting. Raven shows that calculation and uses Monte Carlo sampling to estimate your share of the pot against plausible opponent hands. Earlier bets affect which hands it considers likely.
