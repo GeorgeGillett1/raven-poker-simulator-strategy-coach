@@ -1,0 +1,8 @@
+Restored original Raven Table companion artwork.
+
+Copied without image changes from:
+archive/raven-table-before-rebuild-2026-10-16/public/pets/raven/
+
+spritesheet.webp is the original 1536 x 2288 transparent sprite sheet, arranged
+in 8 columns and 11 rows. Each frame is 192 x 208 pixels. The original animation
+state mapping is preserved in src/components/RavenSprite.jsx.

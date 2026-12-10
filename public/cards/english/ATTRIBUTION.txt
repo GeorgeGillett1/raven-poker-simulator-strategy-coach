@@ -1,0 +1,21 @@
+English-pattern playing cards
+
+Artwork: Dmitry Fomin, 2017.
+Licence: Creative Commons CC0 1.0 Universal Public Domain Dedication.
+Source: https://commons.wikimedia.org/wiki/File:English_pattern_playing_cards_deck.svg
+Licence deed: https://creativecommons.org/publicdomain/zero/1.0/
+Legal text: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+All 52 individual card pages are listed in sources.json. The artist explicitly
+dedicated this original artwork to the public domain under CC0.
+
+The SVG paths were obtained from John Morris's Toranpu English-pattern module,
+which preserves Fomin's drawings and optimizes their vector paths. That project's
+preparation is covered by the included TORANPU-MIT-LICENSE.txt. See sources.json
+for the exact repository revision and a SHA-256 checksum for every local card.
+https://github.com/johnmorrisdotca/toranpu/blob/main/docs/credits.md
+
+Raven Table extracts the 52 standard cards, adds standalone SVG wrappers and a
+white rounded background, and names files using its existing card codes, such
+as As.svg (ace of spades) and Th.svg (ten of hearts). No jokers are used.
+All assets are local; loading a card does not contact a third-party server.

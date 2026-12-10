@@ -1,0 +1,323 @@
+{
+  "author": "Dmitry Fomin",
+  "year": 2017,
+  "artworkLicense": "CC0-1.0",
+  "source": "https://commons.wikimedia.org/wiki/File:English_pattern_playing_cards_deck.svg",
+  "svgPreparation": "Toranpu by John Morris; MIT; optimized paths extracted from its English-pattern module. Raven Table adds an SVG wrapper and white rounded card background.",
+  "mirror": "https://github.com/johnmorrisdotca/toranpu/blob/46e422d0bf90f61503c77156e4bc2f822d2a47a8/src/designs/english.ts",
+  "downloadedAt": "2026-10-16",
+  "cards": [
+    {
+      "card": "2s",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_2_of_spades.svg",
+      "sha256": "4f936283dd38e794a9c1f45edb5130f66adb03438ac7458ba452a8c65e034351",
+      "bytes": 1689
+    },
+    {
+      "card": "3s",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_3_of_spades.svg",
+      "sha256": "7f2068757185d26fd5889968d0a6164d6f88fe734758ccbdf7c48839981022bc",
+      "bytes": 1997
+    },
+    {
+      "card": "4s",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_4_of_spades.svg",
+      "sha256": "b3fc8b7aaf450c8924a3145f1f2fd31b3ac6d9731fa5f57e967e19802e562bc2",
+      "bytes": 2003
+    },
+    {
+      "card": "5s",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_5_of_spades.svg",
+      "sha256": "5ed918ea1fb6b792e8bc096a5eb8c3f3027f170b7137f7f50a2077214b7f1f12",
+      "bytes": 2380
+    },
+    {
+      "card": "6s",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_6_of_spades.svg",
+      "sha256": "a339227afc7f79849155b191cdd361768490656fcbe47ece5ad63c050b9a67e2",
+      "bytes": 2781
+    },
+    {
+      "card": "7s",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_7_of_spades.svg",
+      "sha256": "f3c88c7ba6562a4c835364d4abad74b3317e27b303744dcfb97c2fb5fef285b2",
+      "bytes": 2800
+    },
+    {
+      "card": "8s",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_8_of_spades.svg",
+      "sha256": "6daa1992addc1a0772d57e26aa0760c3e73fd7aee6cbe9ee170bedd6b777d3f7",
+      "bytes": 3495
+    },
+    {
+      "card": "9s",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_9_of_spades.svg",
+      "sha256": "1b67ab38cfa21d6dfeb2a007a7302bd63faf2cae72db70889ce5293d2ea7e4b3",
+      "bytes": 3608
+    },
+    {
+      "card": "Ts",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_10_of_spades.svg",
+      "sha256": "3d99dec8c26a68766ff2a2a661f0e289b0fc6e85cdf039373c1ac10cab3b59dc",
+      "bytes": 3846
+    },
+    {
+      "card": "As",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_ace_of_spades.svg",
+      "sha256": "f79c731850aab0164587317bbf495e9c8931e0831a2c61c769248e73830743c7",
+      "bytes": 1204
+    },
+    {
+      "card": "Js",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_jack_of_spades.svg",
+      "sha256": "6a0461360fb5e3e0ca1a884dfd2fe4d8c2f8d2e5095c345630ecbe31df9923a2",
+      "bytes": 51489
+    },
+    {
+      "card": "Qs",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_queen_of_spades.svg",
+      "sha256": "088d9983866cb26ad9fdaadda2fdfd4485e2cbf4797600ab7594ff85acdcc29f",
+      "bytes": 50045
+    },
+    {
+      "card": "Ks",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_king_of_spades.svg",
+      "sha256": "8cc3f142421c59a364b13cfb2bf1ff84ece6142b1bda2264fad9325761de5c6a",
+      "bytes": 48264
+    },
+    {
+      "card": "2h",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_2_of_hearts.svg",
+      "sha256": "9147652238431b54d289ab20622536928e678670b5d2a587141136196a4e5298",
+      "bytes": 1421
+    },
+    {
+      "card": "3h",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_3_of_hearts.svg",
+      "sha256": "608294647cd50546543af6ba179ccd4b3bd0742f0a2b9bc0b34268081ab45fca",
+      "bytes": 1660
+    },
+    {
+      "card": "4h",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_4_of_hearts.svg",
+      "sha256": "9a433edc135ef34b544e1ac090300dd218aac7e08f4de503d5bcdbf7bfa6a9f9",
+      "bytes": 1608
+    },
+    {
+      "card": "5h",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_5_of_hearts.svg",
+      "sha256": "e5b500f0f69591b9d9515364d2ea59cab07430fb7dbfeb79b873f40085acbbe3",
+      "bytes": 2134
+    },
+    {
+      "card": "6h",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_6_of_hearts.svg",
+      "sha256": "00f3e452773ddbed56707d1c5da7a88ba935d5874aaa3b62e724167349d170a8",
+      "bytes": 2240
+    },
+    {
+      "card": "7h",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_7_of_hearts.svg",
+      "sha256": "cfd4d2eebae004317584d63275dabd219de619752f2d3efca059f4361ce3014f",
+      "bytes": 2190
+    },
+    {
+      "card": "8h",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_8_of_hearts.svg",
+      "sha256": "10deec02c61d001fe0a6070bbb04fac8d1abd4a95512877bcb8abb61169f7312",
+      "bytes": 2819
+    },
+    {
+      "card": "9h",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_9_of_hearts.svg",
+      "sha256": "248fdff2905ec55933a350b3ac4c47acebac1d62cc71299d4e9f4c823e56c812",
+      "bytes": 2866
+    },
+    {
+      "card": "Th",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_10_of_hearts.svg",
+      "sha256": "ac8c73266e7fb8d39fc32a188af60b9f60ab63852b6d0493bda5d08d7989df93",
+      "bytes": 3038
+    },
+    {
+      "card": "Ah",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_ace_of_hearts.svg",
+      "sha256": "44186a2e747c9dea394b54bdd33e1bb912af39695775cf533766ed3dc13b1363",
+      "bytes": 1004
+    },
+    {
+      "card": "Jh",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_jack_of_hearts.svg",
+      "sha256": "7531fddd86b80e2c3f3ba0cf6cad53944932131e2ced2cf6dca3c1b2801feab8",
+      "bytes": 47058
+    },
+    {
+      "card": "Qh",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_queen_of_hearts.svg",
+      "sha256": "ae99aa5e73ad1c6ff482b2f9632a151331801263c69403449e644fc6b536db23",
+      "bytes": 40282
+    },
+    {
+      "card": "Kh",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_king_of_hearts.svg",
+      "sha256": "d590abc6d0765275a9e33cc82750207151c2f01fed8a7dcf8fab80e5579cb8a0",
+      "bytes": 59080
+    },
+    {
+      "card": "2d",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_2_of_diamonds.svg",
+      "sha256": "6365b5fc63842858878bdd5ffe25d10e7fc3baa0b4b2648e08898487c228564c",
+      "bytes": 1017
+    },
+    {
+      "card": "3d",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_3_of_diamonds.svg",
+      "sha256": "487acda0b4ae5806a5da5ec75946e412992d10ffb7bbd4e4a45d930ae7372c5d",
+      "bytes": 1150
+    },
+    {
+      "card": "4d",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_4_of_diamonds.svg",
+      "sha256": "34bbf4442582767d145b9e1c0d1f97cbf81680814db64c72272a8f420cf3d5e3",
+      "bytes": 990
+    },
+    {
+      "card": "5d",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_5_of_diamonds.svg",
+      "sha256": "e1760a77db279d4bd0129c57a04a8740f06106375f9035b694471abaab43a381",
+      "bytes": 1212
+    },
+    {
+      "card": "6d",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_6_of_diamonds.svg",
+      "sha256": "9a7fbe4f6a77fcccf847afbef2b37361a9ecfbcea825a521e46e5b651da8a10f",
+      "bytes": 1410
+    },
+    {
+      "card": "7d",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_7_of_diamonds.svg",
+      "sha256": "d49a1a9f003d4a9c6683519e88a902c5c33691c773a2471b6001a3cc40710c4e",
+      "bytes": 1254
+    },
+    {
+      "card": "8d",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_8_of_diamonds.svg",
+      "sha256": "c02cf6f4eaef2a9bd662a0064861ef2926c8d632dce16f750e1d35cf8770c7ad",
+      "bytes": 1774
+    },
+    {
+      "card": "9d",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_9_of_diamonds.svg",
+      "sha256": "a7497fd09038dd0c665d3c7bc03ad3c8c0139d2d97de900b241a9868be1020a6",
+      "bytes": 1710
+    },
+    {
+      "card": "Td",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_10_of_diamonds.svg",
+      "sha256": "4c67eb56403bb55805b3b8c5d6ab3dc857c7553854d6bae056ab1e1c7f99af8f",
+      "bytes": 1775
+    },
+    {
+      "card": "Ad",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_ace_of_diamonds.svg",
+      "sha256": "b0636946a7ed29bf76cc7d6171e2071b83f241a60ded0b789a5ffc75ed39ed7c",
+      "bytes": 709
+    },
+    {
+      "card": "Jd",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_jack_of_diamonds.svg",
+      "sha256": "db6571c6bfde39c7894708ce0c269a988accf5d100af1b1f6e28dc48b94b7092",
+      "bytes": 45829
+    },
+    {
+      "card": "Qd",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_queen_of_diamonds.svg",
+      "sha256": "a4ab8276f926e014fdfbeaea66b706a521954790ccd5cd6579dd92079e1ebd7b",
+      "bytes": 38781
+    },
+    {
+      "card": "Kd",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_king_of_diamonds.svg",
+      "sha256": "bfa6479caa7536482aa5cf822c830f44b0122f0c104201cd33ab25e12188b940",
+      "bytes": 40893
+    },
+    {
+      "card": "2c",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_2_of_clubs.svg",
+      "sha256": "ed15079db4d672eb7bb177cf7861b901e71364bfa380a285157d71c22103384a",
+      "bytes": 1805
+    },
+    {
+      "card": "3c",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_3_of_clubs.svg",
+      "sha256": "783a9ec4a1c402e16decb7ea7ef2b0a1b5f7d239b8becd8bd7cfd27c2b28206a",
+      "bytes": 2121
+    },
+    {
+      "card": "4c",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_4_of_clubs.svg",
+      "sha256": "b99f202ec8176ca3a775a7d0cb0d6b59608c64f1d8b593074ffb45b4cf4af286",
+      "bytes": 2143
+    },
+    {
+      "card": "5c",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_5_of_clubs.svg",
+      "sha256": "07cbc357398cb239345e678cf99663ff15dcea6d64f2c0c78d9757d9c4a02baa",
+      "bytes": 2530
+    },
+    {
+      "card": "6c",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_6_of_clubs.svg",
+      "sha256": "5bb32c65adbc8d4e627634779dc79f696a8248422e6965970264c244e3c290f9",
+      "bytes": 2929
+    },
+    {
+      "card": "7c",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_7_of_clubs.svg",
+      "sha256": "afac7aee49e3b1280ba27ac75cf99a91645abf7089bae9167f996bf1aa381b6f",
+      "bytes": 2956
+    },
+    {
+      "card": "8c",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_8_of_clubs.svg",
+      "sha256": "a9f0439289d349af032dfea24e61f847e07b7f37307f9f88855a42ca2f5d9afa",
+      "bytes": 3659
+    },
+    {
+      "card": "9c",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_9_of_clubs.svg",
+      "sha256": "99daf1c7e4dee563d605b4cc17d198c051d3b0907d98fbc2b479452ccc8aaa30",
+      "bytes": 3779
+    },
+    {
+      "card": "Tc",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_10_of_clubs.svg",
+      "sha256": "9be59a649342e8d601620ec060f1946607a95ed350be76e324a7d610706a9d40",
+      "bytes": 4026
+    },
+    {
+      "card": "Ac",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_ace_of_clubs.svg",
+      "sha256": "243ecba14a76d5833401accaf67b120d57bffba5152d3013ca3ecd2f8c22740c",
+      "bytes": 1312
+    },
+    {
+      "card": "Jc",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_jack_of_clubs.svg",
+      "sha256": "95c679e1429e781857d4d70c4be5dbd093853ef589577fdc203aa2cc6192a8c0",
+      "bytes": 50459
+    },
+    {
+      "card": "Qc",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_queen_of_clubs.svg",
+      "sha256": "130b214ec83b388760b2bc48e81c3f9bdad5e96bd3a4d656c5ee966e25ef9a52",
+      "bytes": 55282
+    },
+    {
+      "card": "Kc",
+      "source": "https://commons.wikimedia.org/wiki/File:English_pattern_king_of_clubs.svg",
+      "sha256": "b4c024f64981d878c84d269585aefcbcf876b108b30f82166332efa9d5235cf7",
+      "bytes": 51377
+    }
+  ]
+}
